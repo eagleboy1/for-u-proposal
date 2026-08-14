@@ -182,12 +182,16 @@ $("envelope").addEventListener("click", function () {
 `Dear ${herName},
 
 If you're reading this, then you opened the letter.
+"A few words, just for you💕"
+
+"Teri yaad bhi kya kamal karti hai.
+ Kaise kaise dil se sawal karti hai.
+ Ek pal bhi mujhe tanha hone nahi deti.
+ Teri yaad bhi mera kitna khayal rakhti hai,"
 
 I wanted to make something a little different —
 something you could keep as a small memory.
-
 So take your time.
-
 There's more waiting for you.
 
 — Aryan 🧿`,
@@ -471,12 +475,12 @@ function showPersonalMessage() {
         $("personalMessageText"),
 
 `There are some things that are difficult to say out loud.
-
 So I thought I'd write them here instead.
 
 You have become a meaningful part of my life,
 and I'm genuinely grateful for the moments,
 the conversations and the memories.
+Please galat mat sochna🥹.
 
 I just wanted you to know that. ❤️`,
 
@@ -561,12 +565,18 @@ function showProposalLetter() {
         $("proposalLetterText"),
 
 `Maybe the easiest thing would be to simply ask.
-
 But I wanted you to know why I'm asking.
 
-I appreciate having you in my life,
-and I would love to make more memories together.
-
+Jab tum mili thi wo meri jindagi ka i guess ek lucky 
+day tha. Aur honestly ye kuchh chize hai jo kafi time
+se mere mind me hai or me nahi chahta ki tum kabhi 
+mujhse door jao. I just hope you feel the same way 
+about me. Aur ek baat jo mere mnn me hai me kafi time 
+se kehna chahta hoon.....I really like you jaanudi😭🌹,
+I would love to make more memories together. 
+             💗🌹 I LOVE YOU🌹💗
+Dekho me tumhare answer ki respect karta hu to jo tumhe 
+lgta hai whi karna🥰.
 So here's my question...
 
 Will you be my partner? ❤️`,
