@@ -567,12 +567,9 @@ function showProposalLetter() {
 `Maybe the easiest thing would be to simply ask.
 But I wanted you to know why I'm asking.
 
-Jab tum mili thi wo meri jindagi ka i guess ek lucky 
-day tha. Aur honestly ye kuchh chize hai jo kafi time
-se mere mind me hai or me nahi chahta ki tum kabhi 
-mujhse door jao. I just hope you feel the same way 
-about me. Aur ek baat jo mere mnn me hai me kafi time 
-se kehna chahta hoon.....I really like you jaanudi😭🌹,
+Jab tum mili thi wo meri jindagi ka i guess ek lucky day tha. 
+Aur honestly ye kuchh chize hai jo kafi time se mere mind me hai. Aur me nahi chahta ki tum kabhi mujhse door jao. 
+I just hope you feel the same way about me. Ek baat jo mere mnn me hai main kafi time se kehna chahta hoon.....I really like you jaanudi😭🌹,
 I would love to make more memories together. 
              💗🌹 I LOVE YOU🌹💗
 Dekho me tumhare answer ki respect karta hu to jo tumhe 
