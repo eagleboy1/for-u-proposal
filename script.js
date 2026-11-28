@@ -474,15 +474,15 @@ function showPersonalMessage() {
 
         $("personalMessageText"),
 
-`There are some things that are difficult to say out loud.
+`There are some things Jo sayad mujhe keh dena chahiye.
 So I thought I'd write them here instead.
 
 You have become a meaningful part of my life,
 and I'm genuinely grateful for the moments,
 the conversations and the memories.
-Please galat mat sochna🥹.
+toh please soch samajh ke hi jawab dena or isse acha time ho bhi ni sakta.
 
-I just wanted you to know that. ❤️`,
+I just wanted you to ask you that. ❤️`,
 
         30,
 
@@ -567,16 +567,16 @@ function showProposalLetter() {
 `Maybe the easiest thing would be to simply ask.
 But I wanted you to know why I'm asking.
 
-Jab tum mili thi wo meri jindagi ka i guess ek lucky day tha. 
-Aur honestly ye kuchh chize hai jo kafi time se mere mind me hai. Aur me nahi chahta ki tum kabhi mujhse door jao. 
-I just hope you feel the same way about me. Ek baat jo mere mnn me hai main kafi time se kehna chahta hoon.....I really like you jaanudi😭🌹,
+Jab meri tumse mulaqat ankho me suru hui wo din bohot hi lucky tha mere liye. 
+Aur ye baat aap bhi jante hi ho. Aur me nahi chahta ki tum kabhi mujhse door jao. 
+I just hope you feel the same way about me. Or me ni chahta ki aap hi sab karte rho me betha rhu to me ye chize bta rha hu.....I really like you jaanudi😭🌹,
 I would love to make more memories together. 
              💗🌹 I LOVE YOU🌹💗
-Dekho me tumhare answer ki respect karta hu to jo tumhe 
-lgta hai whi karna🥰.
+I know your answer but mujhe apse sunna 
+hai ummid to yhi hai ki same ho🥰.
 So here's my question...
 
-Will you be my partner? ❤️`,
+Will you be my lovly partner? ❤️`,
 
         32,
 
