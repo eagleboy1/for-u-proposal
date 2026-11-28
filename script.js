@@ -181,7 +181,7 @@ $("envelope").addEventListener("click", function () {
 
 `Dear ${herName},
 
-If you're reading this, then you opened the letter.
+If you're reading this, then you are the only one.
 "A few words, just for you💕"
 
 "Teri yaad bhi kya kamal karti hai.
@@ -475,7 +475,7 @@ function showPersonalMessage() {
         $("personalMessageText"),
 
 `There are some things Jo sayad mujhe keh dena chahiye.
-So I thought I'd write them here instead.
+Mujhe samjh ni ara kya bolu pr ye apke liye bache.
 
 You have become a meaningful part of my life,
 and I'm genuinely grateful for the moments,
